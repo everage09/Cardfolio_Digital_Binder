@@ -257,3 +257,16 @@ pm run build 정상 통과.
     - 최신 Vite 빌드 환경 호환을 위해 `resolve.alias` 경로 설정을 `fileURLToPath` 기반으로 정리.
 - **검증**: `npm run typecheck` 및 `npm run build` 정상 통과.
 
+
+### 2026-12-14 — 신규 프리미엄 팩 `プレミアムパック CLASH M@TCH!!` 데이터 추가
+
+- **배경**: 신데렐라 걸즈 × 밀리언라이브 합동 라이브 기념 신규 프리미엄 팩(`CLASH M@TCH!! プレミアムパック`)의 공식 카드리스트 공개 데이터 반영.
+- **주요 구현 내용**:
+  - `images/プレミアムパック CLASH M@TCH!!/`: 공식 카드리스트에 공개된 123종(`img_cgml_01_0001.webp` ~ `img_cgml_01_0123.webp`) 로컬 원본 이미지 배치 (미공개 SEC 12종은 공식 CDN 이미지 부재로 추후 공개 시 추가 예정).
+  - `src/data/clash-match-pack-order.json`: R(1~54)·SSR(64~117) 개인 카드에 적용되는 출연 아이돌 54인 순서 정의.
+  - `scripts/build-card-data.ts`: `getCardRarity()`에 `プレミアムパック CLASH M@TCH!!` 레어도 구간 추가 (`R`: 63종, `SSR`: 54종, `MR`: 6종).
+  - `scripts/card-idol-rules.ts`: 개인 카드(1~54, 64~117) 및 2인 콜라보 카드(R 55~63, MR 118~123) 123종 전체 아이돌 ID 매핑 추가.
+  - `src/utils/packCategories.ts`: `getSubOrder()`에 `CLASH M@TCH` 정렬 순서(4) 추가 (`MOIW DAY1` → `MOIW DAY2` → `IWSF` → `CLASH M@TCH!!`).
+  - `src/data/cards.json`: `npm run build:card-data`로 재생성 완료 (총 21개 팩, 2,937장).
+- **검증**: `npm run build:card-data`, `npm run typecheck`, `npm run build` 정상 통과 및 `プレミアムパック CLASH M@TCH!!` 123종 레어도/아이돌 ID/카테고리 정렬 검증 완료.
+

@@ -66,13 +66,14 @@ function getSubOrder(name: string): number {
   if (name.includes('DAY1')) return 1
   if (name.includes('DAY2')) return 2
   if (name.includes('IWSF')) return 3
+  if (name.includes('CLASH M@TCH')) return 4
   // vol 번호가 없는 기본 팩 (예: アイドルマスターver, ミリオンライブ！ver)은 맨 앞
   return 0
 }
 
 /**
- * 20개 팩을 사용자가 지정한 7개 카테고리 순서대로 그룹화하고,
- * 각 그룹 내에서도 볼륨 순서대로 정렬하여 반환합니다.
+ * 전체 부스터팩을 사용자가 지정한 7개 카테고리 순서대로 그룹화하고,
+ * 각 그룹 내에서도 볼륨/출시 순서대로 정렬하여 반환합니다.
  */
 export function groupPacksByCategory(packs: Pack[]): CategoryGroup[] {
   const groups: CategoryGroup[] = CATEGORY_DEFINITIONS.map((def) => ({

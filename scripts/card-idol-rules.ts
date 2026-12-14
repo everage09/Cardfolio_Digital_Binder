@@ -1,5 +1,6 @@
 import searchGroupData from '../src/data/idol-search-groups.json'
 import iwsfOrder from '../src/data/iwsf-pack-order.json'
+import clashMatchOrder from '../src/data/clash-match-pack-order.json'
 
 // アイドルマスターver의 실제 카드 순서. 등록 당시 idol.json의 올스타즈 13인
 // 순서를 고정하여 이후 명부 재정렬이나 다른 시리즈 추가의 영향을 받지 않게 한다.
@@ -296,6 +297,23 @@ const cardIdolOverrides: Record<string, Record<string, readonly string[]>> = {
     'img_sc_03_0097.webp': ['shirase-sakuya'],
     'img_sc_03_0098.webp': ['mitsumine-yuika'],
   },
+  'プレミアムパック CLASH M@TCH!!': {
+    'img_cgml_01_0055.webp': ['hisakawa-hayate', 'ibuki-tsubasa'],
+    'img_cgml_01_0056.webp': ['hino-akane', 'kousaka-umi'],
+    'img_cgml_01_0057.webp': ['sagisawa-fumika', 'nanao-yuriko'],
+    'img_cgml_01_0058.webp': ['katagiri-sanae', 'baba-konomi'],
+    'img_cgml_01_0059.webp': ['minase-iori', 'koshimizu-sachiko'],
+    'img_cgml_01_0060.webp': ['kimura-natsuki', 'julia'],
+    'img_cgml_01_0061.webp': ['sakurai-momoka', 'suou-momoko'],
+    'img_cgml_01_0062.webp': ['zaizen-tokiko', 'tenkubashi-tomoka'],
+    'img_cgml_01_0063.webp': ['takagaki-kaede', 'sakuramori-kaori'],
+    'img_cgml_01_0118.webp': ['jougasaki-mika', 'tanaka-kotoha'],
+    'img_cgml_01_0119.webp': ['hoshi-shoko', 'mochizuki-anna'],
+    'img_cgml_01_0120.webp': ['yumemi-riamu', 'matsuda-arisa'],
+    'img_cgml_01_0121.webp': ['hisakawa-nagi', 'makabe-mizuki'],
+    'img_cgml_01_0122.webp': ['sajo-yukimi', 'hakozaki-serika'],
+    'img_cgml_01_0123.webp': ['asari-nanami', 'shiraishi-tsumugi'],
+  },
 }
 
 export interface CardIdolOrders {
@@ -335,6 +353,18 @@ export function getCardIdolIds(
       throw new Error('IWSF R·SSR 연결에는 중복 없는 아이돌 ID 43개가 필요합니다.')
     }
     return [iwsfOrder[(number - 1) % 43]]
+  }
+
+  if (packName === 'プレミアムパック CLASH M@TCH!!') {
+    const match = filename.match(/^img_cgml_01_(\d+)\.webp$/)
+    const number = match ? Number(match[1]) : 0
+    if (clashMatchOrder.length !== 54 || new Set(clashMatchOrder).size !== 54) {
+      throw new Error('CLASH M@TCH!! R·SSR 연결에는 중복 없는 아이돌 ID 54개가 필요합니다.')
+    }
+    // R 개인(1~54)과 SSR(64~117)은 같은 54인 순서다. R 2인 카드(55~63)·MR(118~123)은 위의 지정표를 사용한다.
+    if (number >= 1 && number <= 54) return [clashMatchOrder[number - 1]]
+    if (number >= 64 && number <= 117) return [clashMatchOrder[number - 64]]
+    return undefined
   }
 
   // 빌드 시 원본 폴더명과 UI의 MOIW 표시명 모두 같은 규칙을 사용한다.
