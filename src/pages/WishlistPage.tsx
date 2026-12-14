@@ -1,6 +1,4 @@
-import React, { useState, useMemo, useCallback, useRef } from 'react'
-import ReactDOM from 'react-dom/client'
-import { toPng } from 'html-to-image'
+import React, { useState, useMemo, useRef } from 'react'
 import { CardsData, Card } from '../types/card'
 import { CardModal } from '../components/CardModal'
 import { ConfirmDialog } from '../components/ConfirmDialog'
@@ -9,7 +7,7 @@ import idolData from '../data/idol.json'
 import { findMatchingIdolIds, splitIdolSearchQuery } from '../utils/idolSearch'
 import { useWishlistStore, WishlistSortMode } from '../stores/useWishlistStore'
 import { WishlistGrid } from '../features/wishlist/WishlistGrid'
-import { ExportViewForCapture } from '../features/wishlist/WishlistExportView'
+import { WishlistPrintModal } from '../features/wishlist/WishlistExportView'
 import { getSortedPacks } from '../utils/packCategories'
 import { sortWishedCards, WishedCardItem } from '../utils/wishlistSort'
 
@@ -17,25 +15,9 @@ interface WishlistPageProps {
   data: CardsData
 }
 
-/** 캡처 대상 div 내의 모든 <img>가 로드될 때까지 대기 */
-async function waitForImages(el: HTMLElement): Promise<void> {
-  const imgs = Array.from(el.querySelectorAll<HTMLImageElement>('img'))
-  await Promise.all(
-    imgs.map(
-      (img) =>
-        img.complete
-          ? Promise.resolve()
-          : new Promise<void>((res) => {
-              img.onload = () => res()
-              img.onerror = () => res() // 에러 이미지도 건너뛰기
-            }),
-    ),
-  )
-}
-
 export const WishlistPage: React.FC<WishlistPageProps> = ({ data }) => {
   const [selectedCard, setSelectedCard] = useState<Card | null>(null)
-  const [isExporting, setIsExporting] = useState(false)
+  const [isPrintOpen, setIsPrintOpen] = useState(false)
   const [isClearDialogOpen, setIsClearDialogOpen] = useState(false)
   const [searchQuery, setSearchQuery] = useState('')
   const titleRef = useRef<HTMLHeadingElement>(null)
@@ -85,59 +67,8 @@ export const WishlistPage: React.FC<WishlistPageProps> = ({ data }) => {
     return sortWishedCards(filteredWishedCards, sortMode)
   }, [filteredWishedCards, sortMode])
 
-  /**
-   * PNG 내보내기 — 동적 마운트 패턴
-   * (A안: 검색 중일 때는 검색된 카드들만 모아서 팩 순서대로 PNG 내보내기)
-   */
-  const handleExport = useCallback(async () => {
-    const exportCards = isSearching ? filteredWishedCards : wishedCards
-    if (exportCards.length === 0) return
-    setIsExporting(true)
-
-    // 임시 컨테이너: 화면에는 보이지 않지만 렌더링은 정상 수행
-    const tempContainer = document.createElement('div')
-    tempContainer.style.cssText =
-      'position:fixed;top:0;left:0;opacity:0;pointer-events:none;z-index:-1;'
-    document.body.appendChild(tempContainer)
-
-    const root = ReactDOM.createRoot(tempContainer)
-
-    try {
-      // 캡처 대상 div를 콜백으로 받아옴
-      const captureEl = await new Promise<HTMLDivElement>((resolve) => {
-        root.render(
-          <ExportViewForCapture
-            wishedCards={exportCards}
-            wishes={wishes}
-            onMount={resolve}
-          />,
-        )
-      })
-
-      // 모든 이미지 로드 완료까지 대기
-      await waitForImages(captureEl)
-
-      // 추가 렌더 안정화 대기 (글꼴·레이아웃 확정)
-      await new Promise((res) => setTimeout(res, 120))
-
-      const dataUrl = await toPng(captureEl, {
-        pixelRatio: 2,
-        backgroundColor: '#ffffff',
-      })
-
-      const link = document.createElement('a')
-      link.download = `wishlist_${new Date().toISOString().slice(0, 10)}.png`
-      link.href = dataUrl
-      link.click()
-    } catch (err) {
-      console.error('PNG 내보내기 실패:', err)
-      alert('이미지 저장에 실패했습니다. 잠시 후 다시 시도해 주세요.')
-    } finally {
-      root.unmount()
-      tempContainer.remove()
-      setIsExporting(false)
-    }
-  }, [isSearching, filteredWishedCards, wishedCards, wishes])
+  // 인쇄·PDF 출력 시에는 검색 중이면 검색된 카드만, 아니면 전체 카드를 팩 순서대로 유지
+  const exportCards = isSearching ? filteredWishedCards : wishedCards
 
   return (
     <div className="wishlist-page">
@@ -186,12 +117,12 @@ export const WishlistPage: React.FC<WishlistPageProps> = ({ data }) => {
                 </div>
 
                 <button
+                  type="button"
                   className="wishlist-export-btn"
-                  onClick={handleExport}
-                  disabled={isExporting}
-                  title={isSearching ? '검색된 위시 카드를 PNG 이미지로 저장' : '위시 리스트를 PNG 이미지로 저장'}
+                  onClick={() => setIsPrintOpen(true)}
+                  title={isSearching ? '검색된 위시 카드를 인쇄 또는 PDF로 저장' : '위시 리스트를 인쇄 또는 PDF로 저장'}
                 >
-                  {isExporting ? '저장 중…' : '🖼 이미지로 저장'}
+                  🖨 인쇄 / PDF 저장
                 </button>
               </>
             )}
@@ -240,6 +171,14 @@ export const WishlistPage: React.FC<WishlistPageProps> = ({ data }) => {
       )}
 
       <CardModal card={selectedCard} onClose={() => setSelectedCard(null)} />
+      {isPrintOpen && (
+        <WishlistPrintModal
+          wishedCards={exportCards}
+          wishes={wishes}
+          searchQuery={isSearching ? searchQuery.trim() : undefined}
+          onClose={() => setIsPrintOpen(false)}
+        />
+      )}
       {isClearDialogOpen && (
         <ConfirmDialog
           title="위시 리스트를 모두 비울까요?"

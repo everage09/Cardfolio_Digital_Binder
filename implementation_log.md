@@ -270,3 +270,20 @@ pm run build 정상 통과.
   - `src/data/cards.json`: `npm run build:card-data`로 재생성 완료 (총 21개 팩, 2,937장).
 - **검증**: `npm run build:card-data`, `npm run typecheck`, `npm run build` 정상 통과 및 `プレミアムパック CLASH M@TCH!!` 123종 레어도/아이돌 ID/카테고리 정렬 검증 완료.
 
+
+### 2026-12-14 — 위시 리스트 내보내기 기능을 인쇄 / PDF 출력 뷰로 전환
+
+- **배경**: 공식 CDN 이미지 직접 참조 전환 이후 공식 CDN이 CORS(`Access-Control-Allow-Origin`) 헤더를 제공하지 않아 `html-to-image` 기반 PNG 캡처가 실패하던 문제 해결. 별도 서버/프록시 호출 및 스패밍 위험이 없는 순수 정적 인쇄/PDF 출력 방식으로 전환.
+- **주요 구현 내용**:
+  - `src/features/wishlist/WishlistExportView.tsx`:
+    - `ExportViewForCapture`를 `WishlistPrintModal`로 전환 (`createPortal` 기반 미리보기 모달).
+    - 팩별 그룹핑, 레어도 뱃지, 목표 수량 뱃지, 검색 필터 요약 및 이미지 로드 상태 표시 지원.
+    - 가로형/세로형 카드 모두 잘리지 않도록 `object-fit: contain` 적용 및 ESC/오버레이 닫기 지원.
+  - `src/pages/WishlistPage.tsx`:
+    - `html-to-image` 동적 마운트 캡처 로직 제거, `🖨 인쇄 / PDF 저장` 버튼 클릭 시 인쇄 미리보기 모달 오픈.
+    - 검색 중일 때는 검색된 위시 카드만, 아닐 때는 전체 위시 카드를 팩 순서대로 출력.
+  - `src/styles/app.css`:
+    - 미리보기 모달 스타일 및 `@media print` 다중 페이지 출력 규칙(`body.is-printing-wishlist #root` 숨김, `print-color-adjust: exact`, `break-inside: avoid` 등) 추가.
+  - `package.json`, `package-lock.json`: 미사용 `html-to-image` 패키지 제거.
+- **검증**: `npm run typecheck` 및 `npm run build` 정상 통과.
+
