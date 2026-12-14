@@ -23275,6 +23275,1626 @@
       ]
     },
     {
+      "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121",
+      "name": "プレミアムパック CLASH M@TCH!!",
+      "cards": [
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0001.webp",
+          "filename": "img_cgml_01_0001.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0001.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0001.webp",
+          "sortOrder": 0,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "kitami-yuzu"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0002.webp",
+          "filename": "img_cgml_01_0002.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0002.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0002.webp",
+          "sortOrder": 1,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "koseki-reina"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0003.webp",
+          "filename": "img_cgml_01_0003.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0003.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0003.webp",
+          "sortOrder": 2,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "saionji-kotoka"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0004.webp",
+          "filename": "img_cgml_01_0004.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0004.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0004.webp",
+          "sortOrder": 3,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "shibuya-rin"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0005.webp",
+          "filename": "img_cgml_01_0005.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0005.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0005.webp",
+          "sortOrder": 4,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "takamori-aiko"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0006.webp",
+          "filename": "img_cgml_01_0006.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0006.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0006.webp",
+          "sortOrder": 5,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "tada-riina"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0007.webp",
+          "filename": "img_cgml_01_0007.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0007.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0007.webp",
+          "sortOrder": 6,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "tsujino-akari"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0008.webp",
+          "filename": "img_cgml_01_0008.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0008.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0008.webp",
+          "sortOrder": 7,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "natalia"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0009.webp",
+          "filename": "img_cgml_01_0009.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0009.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0009.webp",
+          "sortOrder": 8,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "hayami-kanade"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0010.webp",
+          "filename": "img_cgml_01_0010.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0010.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0010.webp",
+          "sortOrder": 9,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "maekawa-miku"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0011.webp",
+          "filename": "img_cgml_01_0011.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0011.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0011.webp",
+          "sortOrder": 10,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "matoba-risa"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0012.webp",
+          "filename": "img_cgml_01_0012.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0012.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0012.webp",
+          "sortOrder": 11,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "mimura-kanako"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0013.webp",
+          "filename": "img_cgml_01_0013.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0013.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0013.webp",
+          "sortOrder": 12,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "mukai-takumi"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0014.webp",
+          "filename": "img_cgml_01_0014.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0014.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0014.webp",
+          "sortOrder": 13,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "ohtsuki-yui"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0015.webp",
+          "filename": "img_cgml_01_0015.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0015.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0015.webp",
+          "sortOrder": 14,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "kamiya-nao"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0016.webp",
+          "filename": "img_cgml_01_0016.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0016.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0016.webp",
+          "sortOrder": 15,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "kita-hinako"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0017.webp",
+          "filename": "img_cgml_01_0017.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0017.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0017.webp",
+          "sortOrder": 16,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "kurosaki-chitose"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0018.webp",
+          "filename": "img_cgml_01_0018.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0018.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0018.webp",
+          "sortOrder": 17,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "kohinata-miho"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0019.webp",
+          "filename": "img_cgml_01_0019.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0019.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0019.webp",
+          "sortOrder": 18,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "shimamura-uzuki"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0020.webp",
+          "filename": "img_cgml_01_0020.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0020.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0020.webp",
+          "sortOrder": 19,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "hisakawa-nagi"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0021.webp",
+          "filename": "img_cgml_01_0021.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0021.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0021.webp",
+          "sortOrder": 20,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "hino-akane"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0022.webp",
+          "filename": "img_cgml_01_0022.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0022.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0022.webp",
+          "sortOrder": 21,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "hori-yuko"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0023.webp",
+          "filename": "img_cgml_01_0023.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0023.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0023.webp",
+          "sortOrder": 22,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "matsunaga-ryo"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0024.webp",
+          "filename": "img_cgml_01_0024.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0024.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0024.webp",
+          "sortOrder": 23,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "mifune-miyu"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0025.webp",
+          "filename": "img_cgml_01_0025.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0025.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0025.webp",
+          "sortOrder": 24,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "miyamoto-frederica"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0026.webp",
+          "filename": "img_cgml_01_0026.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0026.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0026.webp",
+          "sortOrder": 25,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "yuuki-haru"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0027.webp",
+          "filename": "img_cgml_01_0027.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0027.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0027.webp",
+          "sortOrder": 26,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "yorita-yoshino"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0028.webp",
+          "filename": "img_cgml_01_0028.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0028.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0028.webp",
+          "sortOrder": 27,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "kinoshita-hinata"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0029.webp",
+          "filename": "img_cgml_01_0029.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0029.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0029.webp",
+          "sortOrder": 28,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "satake-minako"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0030.webp",
+          "filename": "img_cgml_01_0030.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0030.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0030.webp",
+          "sortOrder": 29,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "shimabara-elena"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0031.webp",
+          "filename": "img_cgml_01_0031.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0031.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0031.webp",
+          "sortOrder": 30,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "julia"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0032.webp",
+          "filename": "img_cgml_01_0032.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0032.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0032.webp",
+          "sortOrder": 31,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "suou-momoko"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0033.webp",
+          "filename": "img_cgml_01_0033.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0033.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0033.webp",
+          "sortOrder": 32,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "nakatani-iku"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0034.webp",
+          "filename": "img_cgml_01_0034.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0034.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0034.webp",
+          "sortOrder": 33,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "nikaido-chizuru"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0035.webp",
+          "filename": "img_cgml_01_0035.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0035.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0035.webp",
+          "sortOrder": 34,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "nonohara-akane"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0036.webp",
+          "filename": "img_cgml_01_0036.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0036.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0036.webp",
+          "sortOrder": 35,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "fukuda-noriko"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0037.webp",
+          "filename": "img_cgml_01_0037.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0037.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0037.webp",
+          "sortOrder": 36,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "miyao-miya"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0038.webp",
+          "filename": "img_cgml_01_0038.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0038.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0038.webp",
+          "sortOrder": 37,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "mogami-shizuka"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0039.webp",
+          "filename": "img_cgml_01_0039.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0039.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0039.webp",
+          "sortOrder": 38,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "momose-rio"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0040.webp",
+          "filename": "img_cgml_01_0040.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0040.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0040.webp",
+          "sortOrder": 39,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "yabuki-kana"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0041.webp",
+          "filename": "img_cgml_01_0041.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0041.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0041.webp",
+          "sortOrder": 40,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "ibuki-tsubasa"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0042.webp",
+          "filename": "img_cgml_01_0042.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0042.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0042.webp",
+          "sortOrder": 41,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "kasuga-mirai"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0043.webp",
+          "filename": "img_cgml_01_0043.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0043.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0043.webp",
+          "sortOrder": 42,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "kitakami-reika"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0044.webp",
+          "filename": "img_cgml_01_0044.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0044.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0044.webp",
+          "sortOrder": 43,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "sakuramori-kaori"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0045.webp",
+          "filename": "img_cgml_01_0045.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0045.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0045.webp",
+          "sortOrder": 44,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "shiraishi-tsumugi"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0046.webp",
+          "filename": "img_cgml_01_0046.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0046.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0046.webp",
+          "sortOrder": 45,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "takayama-sayoko"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0047.webp",
+          "filename": "img_cgml_01_0047.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0047.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0047.webp",
+          "sortOrder": 46,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "tenkubashi-tomoka"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0048.webp",
+          "filename": "img_cgml_01_0048.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0048.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0048.webp",
+          "sortOrder": 47,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "tokugawa-matsuri"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0049.webp",
+          "filename": "img_cgml_01_0049.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0049.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0049.webp",
+          "sortOrder": 48,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "toyokawa-fuka"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0050.webp",
+          "filename": "img_cgml_01_0050.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0050.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0050.webp",
+          "sortOrder": 49,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "nagayoshi-subaru"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0051.webp",
+          "filename": "img_cgml_01_0051.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0051.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0051.webp",
+          "sortOrder": 50,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "baba-konomi"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0052.webp",
+          "filename": "img_cgml_01_0052.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0052.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0052.webp",
+          "sortOrder": 51,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "makabe-mizuki"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0053.webp",
+          "filename": "img_cgml_01_0053.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0053.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0053.webp",
+          "sortOrder": 52,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "yokoyama-nao"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0054.webp",
+          "filename": "img_cgml_01_0054.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0054.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0054.webp",
+          "sortOrder": 53,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "roco"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0055.webp",
+          "filename": "img_cgml_01_0055.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0055.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0055.webp",
+          "sortOrder": 54,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "hisakawa-hayate",
+            "ibuki-tsubasa"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0056.webp",
+          "filename": "img_cgml_01_0056.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0056.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0056.webp",
+          "sortOrder": 55,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "hino-akane",
+            "kousaka-umi"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0057.webp",
+          "filename": "img_cgml_01_0057.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0057.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0057.webp",
+          "sortOrder": 56,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "sagisawa-fumika",
+            "nanao-yuriko"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0058.webp",
+          "filename": "img_cgml_01_0058.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0058.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0058.webp",
+          "sortOrder": 57,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "katagiri-sanae",
+            "baba-konomi"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0059.webp",
+          "filename": "img_cgml_01_0059.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0059.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0059.webp",
+          "sortOrder": 58,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "minase-iori",
+            "koshimizu-sachiko"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0060.webp",
+          "filename": "img_cgml_01_0060.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0060.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0060.webp",
+          "sortOrder": 59,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "kimura-natsuki",
+            "julia"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0061.webp",
+          "filename": "img_cgml_01_0061.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0061.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0061.webp",
+          "sortOrder": 60,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "sakurai-momoka",
+            "suou-momoko"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0062.webp",
+          "filename": "img_cgml_01_0062.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0062.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0062.webp",
+          "sortOrder": 61,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "zaizen-tokiko",
+            "tenkubashi-tomoka"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0063.webp",
+          "filename": "img_cgml_01_0063.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0063.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0063.webp",
+          "sortOrder": 62,
+          "rarity": "R",
+          "rarityName": "レア",
+          "rarityRank": 20,
+          "idolIds": [
+            "takagaki-kaede",
+            "sakuramori-kaori"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0064.webp",
+          "filename": "img_cgml_01_0064.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0064.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0064.webp",
+          "sortOrder": 63,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "kitami-yuzu"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0065.webp",
+          "filename": "img_cgml_01_0065.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0065.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0065.webp",
+          "sortOrder": 64,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "koseki-reina"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0066.webp",
+          "filename": "img_cgml_01_0066.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0066.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0066.webp",
+          "sortOrder": 65,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "saionji-kotoka"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0067.webp",
+          "filename": "img_cgml_01_0067.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0067.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0067.webp",
+          "sortOrder": 66,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "shibuya-rin"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0068.webp",
+          "filename": "img_cgml_01_0068.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0068.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0068.webp",
+          "sortOrder": 67,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "takamori-aiko"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0069.webp",
+          "filename": "img_cgml_01_0069.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0069.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0069.webp",
+          "sortOrder": 68,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "tada-riina"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0070.webp",
+          "filename": "img_cgml_01_0070.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0070.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0070.webp",
+          "sortOrder": 69,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "tsujino-akari"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0071.webp",
+          "filename": "img_cgml_01_0071.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0071.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0071.webp",
+          "sortOrder": 70,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "natalia"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0072.webp",
+          "filename": "img_cgml_01_0072.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0072.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0072.webp",
+          "sortOrder": 71,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "hayami-kanade"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0073.webp",
+          "filename": "img_cgml_01_0073.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0073.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0073.webp",
+          "sortOrder": 72,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "maekawa-miku"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0074.webp",
+          "filename": "img_cgml_01_0074.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0074.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0074.webp",
+          "sortOrder": 73,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "matoba-risa"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0075.webp",
+          "filename": "img_cgml_01_0075.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0075.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0075.webp",
+          "sortOrder": 74,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "mimura-kanako"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0076.webp",
+          "filename": "img_cgml_01_0076.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0076.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0076.webp",
+          "sortOrder": 75,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "mukai-takumi"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0077.webp",
+          "filename": "img_cgml_01_0077.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0077.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0077.webp",
+          "sortOrder": 76,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "ohtsuki-yui"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0078.webp",
+          "filename": "img_cgml_01_0078.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0078.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0078.webp",
+          "sortOrder": 77,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "kamiya-nao"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0079.webp",
+          "filename": "img_cgml_01_0079.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0079.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0079.webp",
+          "sortOrder": 78,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "kita-hinako"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0080.webp",
+          "filename": "img_cgml_01_0080.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0080.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0080.webp",
+          "sortOrder": 79,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "kurosaki-chitose"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0081.webp",
+          "filename": "img_cgml_01_0081.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0081.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0081.webp",
+          "sortOrder": 80,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "kohinata-miho"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0082.webp",
+          "filename": "img_cgml_01_0082.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0082.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0082.webp",
+          "sortOrder": 81,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "shimamura-uzuki"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0083.webp",
+          "filename": "img_cgml_01_0083.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0083.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0083.webp",
+          "sortOrder": 82,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "hisakawa-nagi"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0084.webp",
+          "filename": "img_cgml_01_0084.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0084.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0084.webp",
+          "sortOrder": 83,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "hino-akane"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0085.webp",
+          "filename": "img_cgml_01_0085.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0085.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0085.webp",
+          "sortOrder": 84,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "hori-yuko"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0086.webp",
+          "filename": "img_cgml_01_0086.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0086.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0086.webp",
+          "sortOrder": 85,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "matsunaga-ryo"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0087.webp",
+          "filename": "img_cgml_01_0087.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0087.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0087.webp",
+          "sortOrder": 86,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "mifune-miyu"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0088.webp",
+          "filename": "img_cgml_01_0088.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0088.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0088.webp",
+          "sortOrder": 87,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "miyamoto-frederica"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0089.webp",
+          "filename": "img_cgml_01_0089.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0089.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0089.webp",
+          "sortOrder": 88,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "yuuki-haru"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0090.webp",
+          "filename": "img_cgml_01_0090.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0090.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0090.webp",
+          "sortOrder": 89,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "yorita-yoshino"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0091.webp",
+          "filename": "img_cgml_01_0091.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0091.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0091.webp",
+          "sortOrder": 90,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "kinoshita-hinata"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0092.webp",
+          "filename": "img_cgml_01_0092.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0092.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0092.webp",
+          "sortOrder": 91,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "satake-minako"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0093.webp",
+          "filename": "img_cgml_01_0093.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0093.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0093.webp",
+          "sortOrder": 92,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "shimabara-elena"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0094.webp",
+          "filename": "img_cgml_01_0094.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0094.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0094.webp",
+          "sortOrder": 93,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "julia"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0095.webp",
+          "filename": "img_cgml_01_0095.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0095.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0095.webp",
+          "sortOrder": 94,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "suou-momoko"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0096.webp",
+          "filename": "img_cgml_01_0096.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0096.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0096.webp",
+          "sortOrder": 95,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "nakatani-iku"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0097.webp",
+          "filename": "img_cgml_01_0097.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0097.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0097.webp",
+          "sortOrder": 96,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "nikaido-chizuru"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0098.webp",
+          "filename": "img_cgml_01_0098.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0098.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0098.webp",
+          "sortOrder": 97,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "nonohara-akane"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0099.webp",
+          "filename": "img_cgml_01_0099.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0099.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0099.webp",
+          "sortOrder": 98,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "fukuda-noriko"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0100.webp",
+          "filename": "img_cgml_01_0100.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0100.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0100.webp",
+          "sortOrder": 99,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "miyao-miya"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0101.webp",
+          "filename": "img_cgml_01_0101.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0101.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0101.webp",
+          "sortOrder": 100,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "mogami-shizuka"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0102.webp",
+          "filename": "img_cgml_01_0102.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0102.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0102.webp",
+          "sortOrder": 101,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "momose-rio"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0103.webp",
+          "filename": "img_cgml_01_0103.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0103.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0103.webp",
+          "sortOrder": 102,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "yabuki-kana"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0104.webp",
+          "filename": "img_cgml_01_0104.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0104.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0104.webp",
+          "sortOrder": 103,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "ibuki-tsubasa"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0105.webp",
+          "filename": "img_cgml_01_0105.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0105.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0105.webp",
+          "sortOrder": 104,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "kasuga-mirai"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0106.webp",
+          "filename": "img_cgml_01_0106.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0106.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0106.webp",
+          "sortOrder": 105,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "kitakami-reika"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0107.webp",
+          "filename": "img_cgml_01_0107.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0107.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0107.webp",
+          "sortOrder": 106,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "sakuramori-kaori"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0108.webp",
+          "filename": "img_cgml_01_0108.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0108.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0108.webp",
+          "sortOrder": 107,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "shiraishi-tsumugi"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0109.webp",
+          "filename": "img_cgml_01_0109.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0109.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0109.webp",
+          "sortOrder": 108,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "takayama-sayoko"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0110.webp",
+          "filename": "img_cgml_01_0110.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0110.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0110.webp",
+          "sortOrder": 109,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "tenkubashi-tomoka"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0111.webp",
+          "filename": "img_cgml_01_0111.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0111.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0111.webp",
+          "sortOrder": 110,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "tokugawa-matsuri"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0112.webp",
+          "filename": "img_cgml_01_0112.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0112.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0112.webp",
+          "sortOrder": 111,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "toyokawa-fuka"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0113.webp",
+          "filename": "img_cgml_01_0113.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0113.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0113.webp",
+          "sortOrder": 112,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "nagayoshi-subaru"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0114.webp",
+          "filename": "img_cgml_01_0114.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0114.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0114.webp",
+          "sortOrder": 113,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "baba-konomi"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0115.webp",
+          "filename": "img_cgml_01_0115.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0115.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0115.webp",
+          "sortOrder": 114,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "makabe-mizuki"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0116.webp",
+          "filename": "img_cgml_01_0116.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0116.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0116.webp",
+          "sortOrder": 115,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "yokoyama-nao"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0117.webp",
+          "filename": "img_cgml_01_0117.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0117.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0117.webp",
+          "sortOrder": 116,
+          "rarity": "SSR",
+          "rarityName": "スーパースペシャルレア",
+          "rarityRank": 40,
+          "idolIds": [
+            "roco"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0118.webp",
+          "filename": "img_cgml_01_0118.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0118.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0118.webp",
+          "sortOrder": 117,
+          "rarity": "MR",
+          "rarityName": "マスターレア",
+          "rarityRank": 60,
+          "idolIds": [
+            "jougasaki-mika",
+            "tanaka-kotoha"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0119.webp",
+          "filename": "img_cgml_01_0119.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0119.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0119.webp",
+          "sortOrder": 118,
+          "rarity": "MR",
+          "rarityName": "マスターレア",
+          "rarityRank": 60,
+          "idolIds": [
+            "hoshi-shoko",
+            "mochizuki-anna"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0120.webp",
+          "filename": "img_cgml_01_0120.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0120.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0120.webp",
+          "sortOrder": 119,
+          "rarity": "MR",
+          "rarityName": "マスターレア",
+          "rarityRank": 60,
+          "idolIds": [
+            "yumemi-riamu",
+            "matsuda-arisa"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0121.webp",
+          "filename": "img_cgml_01_0121.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0121.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0121.webp",
+          "sortOrder": 120,
+          "rarity": "MR",
+          "rarityName": "マスターレア",
+          "rarityRank": 60,
+          "idolIds": [
+            "hisakawa-nagi",
+            "makabe-mizuki"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0122.webp",
+          "filename": "img_cgml_01_0122.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0122.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0122.webp",
+          "sortOrder": 121,
+          "rarity": "MR",
+          "rarityName": "マスターレア",
+          "rarityRank": 60,
+          "idolIds": [
+            "sajo-yukimi",
+            "hakozaki-serika"
+          ]
+        },
+        {
+          "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af20434c415348204d405443482121:img_cgml_01_0123.webp",
+          "filename": "img_cgml_01_0123.webp",
+          "imagePath": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0123.webp",
+          "sourceUrl": "https://cardfolio.idolmaster-official.jp/images/cardlist/img_cgml_01_0123.webp",
+          "sortOrder": 122,
+          "rarity": "MR",
+          "rarityName": "マスターレア",
+          "rarityRank": 60,
+          "idolIds": [
+            "asari-nanami",
+            "shiraishi-tsumugi"
+          ]
+        }
+      ]
+    },
+    {
       "id": "pack-e38397e383ace3839fe382a2e383a0e38391e38383e382af2044415931",
       "name": "プレミアムパック MOIW DAY1",
       "cards": [

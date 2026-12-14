@@ -364,6 +364,20 @@ function getCardRarity(packName: string, filename: string): { rarity: string; ra
     }
   }
 
+  // 11. プレミアムパック CLASH M@TCH!! (공식 카드리스트 공개 123장; 미공개 SEC 12종 제외)
+  // R: 1~63 (63종: 개인 54종 + 콜라보 2인 일러스트 9종)
+  // SSR: 64~117 (54종)
+  // MR: 118~123 (6종)
+  if (packName === 'プレミアムパック CLASH M@TCH!!') {
+    const m = filename.match(/img_cgml_01_(\d+)\.webp/)
+    if (m) {
+      const num = parseInt(m[1], 10)
+      if (num <= 63) return { rarity: 'R', rarityName: 'レア', rarityRank: 20 }
+      if (num <= 117) return { rarity: 'SSR', rarityName: 'スーパースペシャルレア', rarityRank: 40 }
+      if (num <= 123) return { rarity: 'MR', rarityName: 'マスターレア', rarityRank: 60 }
+    }
+  }
+
   return { rarity: 'OTHER', rarityName: 'その他', rarityRank: 0 }
 }
 
