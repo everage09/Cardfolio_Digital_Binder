@@ -1,4 +1,5 @@
-import React, { useEffect, useRef } from 'react'
+import React, { useEffect, useMemo, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { Card } from '../../types/card'
 
 interface WishedCardItem {
@@ -22,21 +23,12 @@ function groupByPack(
   return groups
 }
 
-/** 위시 카드 총 수에 따라 열 수 자동 결정 */
-function calcColumns(total: number): number {
-  if (total <= 5) return total
-  if (total <= 12) return 4
-  if (total <= 20) return 5
-  if (total <= 30) return 6
-  return 7
-}
-
-/** 레어도 뱃지 인라인 스타일 */
+/** 레어도 뱃지 색상 */
 function rarityBadgeStyle(rarity?: string): React.CSSProperties {
   const map: Record<string, { bg: string; color: string }> = {
     N: { bg: '#4b5563', color: '#e5e7eb' },
-    R: { bg: '#1d6ed8', color: '#fff' },
-    SR: { bg: '#7c3aed', color: '#fff' },
+    R: { bg: '#1d6ed8', color: '#ffffff' },
+    SR: { bg: '#7c3aed', color: '#ffffff' },
     SSR: { bg: '#b45309', color: '#fde68a' },
     MR: { bg: '#be123c', color: '#fecdd3' },
     'MR+': { bg: '#7c3aed', color: '#e9d5ff' },
@@ -51,150 +43,223 @@ function rarityBadgeStyle(rarity?: string): React.CSSProperties {
   return { background: s.bg, color: s.color }
 }
 
-// ─────────────────────────────────────────────────────────
-// 캡처 전용 컴포넌트 (동적 마운트 방식으로 사용)
-// 마운트 직후 onMount(divEl) 를 호출해 ref를 상위에 전달합니다.
-// ─────────────────────────────────────────────────────────
-interface ExportViewForCaptureProps {
+interface WishlistPrintModalProps {
   wishedCards: WishedCardItem[]
   wishes: Record<string, number>
-  onMount: (el: HTMLDivElement) => void
+  searchQuery?: string
+  onClose: () => void
 }
 
-export const ExportViewForCapture: React.FC<ExportViewForCaptureProps> = ({
+export const WishlistPrintModal: React.FC<WishlistPrintModalProps> = ({
   wishedCards,
   wishes,
-  onMount,
+  searchQuery,
+  onClose,
 }) => {
-  const ref = useRef<HTMLDivElement>(null)
+  const sheetRef = useRef<HTMLDivElement>(null)
+  const [settledIds, setSettledIds] = useState<Set<string>>(() => new Set())
+  const [failedIds, setFailedIds] = useState<Set<string>>(() => new Set())
 
+  const groups = useMemo(() => groupByPack(wishedCards), [wishedCards])
+  const totalCount = wishedCards.length
+  const totalQty = useMemo(
+    () => wishedCards.reduce((sum, item) => sum + (wishes[item.card.id] ?? 1), 0),
+    [wishedCards, wishes],
+  )
+  const todayStr = useMemo(() => new Date().toISOString().slice(0, 10), [])
+
+  // body 인쇄 전용 클래스 및 스크롤 잠금
   useEffect(() => {
-    if (ref.current) onMount(ref.current)
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    const previousOverflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    document.body.classList.add('is-printing-wishlist')
+    return () => {
+      document.body.style.overflow = previousOverflow
+      document.body.classList.remove('is-printing-wishlist')
+    }
   }, [])
 
-  const groups = groupByPack(wishedCards)
-  const totalCount = wishedCards.length
-  const cols = calcColumns(totalCount)
+  // ESC 키로 닫기
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose()
+    }
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
+  }, [onClose])
 
-  const TILE_W = 120
-  const TILE_H = Math.round(TILE_W / 0.714) // 5:7 비율 ≈ 168px
-  const GAP = 10
-  const SECTION_PADDING = 16
-  const containerWidth = cols * (TILE_W + GAP) - GAP + SECTION_PADDING * 2
+  // 캐시 등으로 이미 로드 완료된 <img> 상태 동기화
+  useEffect(() => {
+    const sheet = sheetRef.current
+    if (!sheet) return
+    const imgs = Array.from(sheet.querySelectorAll<HTMLImageElement>('img[data-card-id]'))
+    const alreadyDone: string[] = []
+    const alreadyFailed: string[] = []
+    for (const img of imgs) {
+      const cardId = img.dataset.cardId
+      if (!cardId || !img.complete) continue
+      alreadyDone.push(cardId)
+      if (img.naturalWidth === 0) alreadyFailed.push(cardId)
+    }
+    if (alreadyDone.length > 0) {
+      setSettledIds((prev) => {
+        const next = new Set(prev)
+        alreadyDone.forEach((id) => next.add(id))
+        return next
+      })
+    }
+    if (alreadyFailed.length > 0) {
+      setFailedIds((prev) => {
+        const next = new Set(prev)
+        alreadyFailed.forEach((id) => next.add(id))
+        return next
+      })
+    }
+  }, [wishedCards])
 
-  return (
+  const markSettled = (cardId: string, failed = false) => {
+    setSettledIds((prev) => {
+      if (prev.has(cardId)) return prev
+      const next = new Set(prev)
+      next.add(cardId)
+      return next
+    })
+    if (failed) {
+      setFailedIds((prev) => {
+        if (prev.has(cardId)) return prev
+        const next = new Set(prev)
+        next.add(cardId)
+        return next
+      })
+    }
+  }
+
+  const loadedCount = settledIds.size
+  const isAllSettled = loadedCount >= totalCount
+
+  const handlePrint = () => {
+    window.print()
+  }
+
+  const handleOverlayClick = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (e.target === e.currentTarget) onClose()
+  }
+
+  return createPortal(
     <div
-      ref={ref}
-      style={{
-        background: '#ffffff',
-        padding: SECTION_PADDING,
-        width: containerWidth,
-        fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
-      }}
+      className="wishlist-print-overlay"
+      onClick={handleOverlayClick}
+      role="dialog"
+      aria-modal="true"
+      aria-label="위시 리스트 인쇄 및 PDF 미리보기"
     >
-      {groups.map((group) => (
-        <div key={group.packName} style={{ marginBottom: 20 }}>
-          {/* 팩 이름 헤더 */}
-          <div
-            style={{
-              fontSize: 11,
-              fontWeight: 700,
-              color: '#374151',
-              padding: '4px 0 6px',
-              borderBottom: '1.5px solid #d1d5db',
-              marginBottom: 8,
-              letterSpacing: '0.02em',
-            }}
-          >
-            {group.packName}
+      <div className="wishlist-print-container">
+        {/* 상단 컨트롤 바 (인쇄 시 숨김) */}
+        <div className="wishlist-print-toolbar no-print">
+          <div className="wishlist-print-toolbar-info">
+            <div className="wishlist-print-toolbar-title-row">
+              <h2>인쇄 / PDF 저장 미리보기</h2>
+              <span className={`wishlist-print-status ${isAllSettled ? 'ready' : 'loading'}`}>
+                {isAllSettled
+                  ? failedIds.size > 0
+                    ? `준비 완료 (실패 ${failedIds.size}장)`
+                    : '모든 이미지 준비 완료'
+                  : `이미지 불러오는 중 (${loadedCount}/${totalCount})`}
+              </span>
+            </div>
+            <p className="wishlist-print-hint">
+              인쇄 창에서 대상을 <strong>‘PDF로 저장’</strong>으로 선택하면 PDF 파일로 저장할 수 있습니다.
+            </p>
           </div>
-
-          {/* 카드 그리드 */}
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: `repeat(${cols}, ${TILE_W}px)`,
-              gap: GAP,
-            }}
-          >
-            {group.cards.map(({ card }) => {
-              const targetQty = wishes[card.id] ?? 1
-              return (
-                <div
-                  key={card.id}
-                  style={{
-                    position: 'relative',
-                    width: TILE_W,
-                    height: TILE_H,
-                    borderRadius: 6,
-                    overflow: 'hidden',
-                  }}
-                >
-                  {/* 카드 이미지 */}
-                  <img
-                    src={card.imagePath}
-                    alt=""
-                    // lazy 금지 — 항상 즉시 로드
-                    loading="eager"
-                    decoding="sync"
-                    style={{
-                      width: '100%',
-                      height: '100%',
-                      objectFit: 'cover',
-                      display: 'block',
-                    }}
-                  />
-
-                  {/* 레어도 뱃지 (좌상단) */}
-                  {card.rarity && (
-                    <div
-                      style={{
-                        position: 'absolute',
-                        top: 4,
-                        left: 4,
-                        fontSize: 8,
-                        fontWeight: 800,
-                        padding: '1px 4px',
-                        borderRadius: 3,
-                        lineHeight: 1.5,
-                        letterSpacing: '0.04em',
-                        ...rarityBadgeStyle(card.rarity),
-                      }}
-                    >
-                      {card.rarity}
-                    </div>
-                  )}
-
-                  {/* 목표 수량 뱃지 (우상단, 원형) */}
-                  <div
-                    style={{
-                      position: 'absolute',
-                      top: 4,
-                      right: 4,
-                      width: 22,
-                      height: 22,
-                      borderRadius: '50%',
-                      background: '#111827',
-                      border: '1.5px solid #ffffff',
-                      color: '#ffffff',
-                      fontSize: 10,
-                      fontWeight: 800,
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      lineHeight: 1,
-                      boxShadow: '0 1px 4px rgba(0,0,0,0.5)',
-                    }}
-                  >
-                    {targetQty}
-                  </div>
-                </div>
-              )
-            })}
+          <div className="wishlist-print-toolbar-actions">
+            <button
+              type="button"
+              className="wishlist-print-action-btn primary"
+              onClick={handlePrint}
+            >
+              🖨 인쇄 / PDF 저장
+            </button>
+            <button
+              type="button"
+              className="wishlist-print-action-btn secondary"
+              onClick={onClose}
+            >
+              닫기
+            </button>
           </div>
         </div>
-      ))}
-    </div>
+
+        {/* 실제 인쇄·PDF 용지 영역 */}
+        <div className="wishlist-print-scroll">
+          <div ref={sheetRef} className="wishlist-print-sheet">
+            <header className="wishlist-print-sheet-header">
+              <div>
+                <h1 className="wishlist-print-sheet-title">Cardfolio 위시 리스트</h1>
+                {searchQuery && (
+                  <p className="wishlist-print-sheet-filter">
+                    검색 필터: “{searchQuery}”
+                  </p>
+                )}
+              </div>
+              <div className="wishlist-print-sheet-meta">
+                <span>{todayStr}</span>
+                <span>
+                  {totalCount}종 · 목표 총 {totalQty}장
+                </span>
+              </div>
+            </header>
+
+            {groups.map((group) => (
+              <section key={group.packName} className="wishlist-print-pack">
+                <div className="wishlist-print-pack-header">
+                  <span>{group.packName}</span>
+                  <span className="wishlist-print-pack-count">{group.cards.length}종</span>
+                </div>
+
+                <div className="wishlist-print-grid">
+                  {group.cards.map(({ card }) => {
+                    const targetQty = wishes[card.id] ?? 1
+                    const isFailed = failedIds.has(card.id)
+                    return (
+                      <div key={card.id} className="wishlist-print-card">
+                        {isFailed ? (
+                          <div className="wishlist-print-card-error">
+                            <span>이미지 로드 실패</span>
+                          </div>
+                        ) : (
+                          <img
+                            data-card-id={card.id}
+                            src={card.imagePath}
+                            alt=""
+                            loading="eager"
+                            decoding="sync"
+                            onLoad={() => markSettled(card.id, false)}
+                            onError={() => markSettled(card.id, true)}
+                          />
+                        )}
+
+                        {card.rarity && (
+                          <div
+                            className="wishlist-print-rarity-badge"
+                            style={rarityBadgeStyle(card.rarity)}
+                          >
+                            {card.rarity}
+                          </div>
+                        )}
+
+                        <div className="wishlist-print-qty-badge">
+                          {targetQty}
+                        </div>
+                      </div>
+                    )
+                  })}
+                </div>
+              </section>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>,
+    document.body,
   )
 }
