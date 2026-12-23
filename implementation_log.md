@@ -287,3 +287,14 @@ pm run build 정상 통과.
   - `package.json`, `package-lock.json`: 미사용 `html-to-image` 패키지 제거.
 - **검증**: `npm run typecheck` 및 `npm run build` 정상 통과.
 
+
+### 2026-12-23 — 검색창 브랜드 검색 지원
+
+- **주요 구현 내용**:
+  - `src/components/IdolSearch.tsx`: 검색창 `placeholder`를 `이름·유닛 검색`에서 `이름·유닛·브랜드 검색`으로 수정.
+  - `src/utils/idolSearch.ts`: `getSearchGroups()`에 브랜드별 검색 그룹(`brandDefinitions`) 추가 및 자동완성/정확 매칭 지원.
+    - 사무원·교사(`isStaff`) 등 기타 인원도 브랜드 검색 결과에 포함.
+    - `밀리언라이브` 검색 시 밀리언라이브 정규팩에 등장하는 765 올스타즈 13인을 함께 포함(총 53명).
+    - `아이돌마스터` / `올스타즈` 검색 시 765 올스타즈 및 사무원 14명 기준으로 매칭되어 밀리언라이브 정규팩 내 올스타즈 카드도 함께 검색되도록 구성.
+- **검증**: `npm run typecheck`, `npm run build` 및 브랜드별 검색 결과(`findMatchingIdolIds`, `getIdolSearchSuggestions`) 검증 통과.
+
