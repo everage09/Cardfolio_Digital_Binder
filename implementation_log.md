@@ -298,3 +298,11 @@ pm run build 정상 통과.
     - `아이돌마스터` / `올스타즈` 검색 시 765 올스타즈 및 사무원 14명 기준으로 매칭되어 밀리언라이브 정규팩 내 올스타즈 카드도 함께 검색되도록 구성.
 - **검증**: `npm run typecheck`, `npm run build` 및 브랜드별 검색 결과(`findMatchingIdolIds`, `getIdolSearchSuggestions`) 검증 통과.
 
+
+### 2026-12-23 — 의존성 패키지 최신화 및 보안 취약점 패치
+
+- **주요 구현 내용**:
+  - `npm update` 실행으로 `package-lock.json` 내 전체 의존성 최신 호환 버전 갱신 (`vite` `8.3.5` → `8.4.5`, `react-router-dom` `7.18.4` → `7.18.8`, `react`/`react-dom` `19.3.0` → `19.3.1`, `zustand` `5.0.15` → `5.1.1`, `@vitejs/plugin-react` `6.1.1` → `6.4.0`, `typescript` `7.0.2` → `7.1.2`, `tsx` `4.23.13` → `4.23.16`, `@types/node` `26.5.1` → `26.6.12`, `@types/react` `19.3.0` → `19.3.4`).
+  - `vite` Critical 1건 및 `react-router` High 2건 해소 (`npm audit` 취약점 0건 달성).
+- **검증**: `npm outdated` (미갱신 항목 0건), `npm audit` (`found 0 vulnerabilities`), `npm run typecheck`, `npm run build` 정상 통과.
+
