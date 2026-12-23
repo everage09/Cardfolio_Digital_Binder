@@ -70,7 +70,7 @@ export const IdolSearch: React.FC<IdolSearchProps> = ({ idols, value, onChange, 
                 setActiveIndex(-1)
                 setIsOpen(true)
               }}
-              placeholder="이름·유닛 검색"
+              placeholder="이름·유닛·브랜드 검색"
               autoComplete="off"
               role="combobox"
               aria-autocomplete="list"
