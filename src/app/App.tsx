@@ -9,12 +9,19 @@ import { useThemeStore } from '../stores/useThemeStore'
 import { useCollectionStore } from '../stores/useCollectionStore'
 import { useCardBrowseStore } from '../stores/useCardBrowseStore'
 import { DataTransferDialog } from '../components/DataTransferDialog'
+import { HelpDialog, hasSeenHelpGuide, markHelpGuideSeen } from '../components/HelpDialog'
 
 const data = cardsData as unknown as CardsData
 
 const AppLayout: React.FC = () => {
   const [homeResetKey, setHomeResetKey] = useState(0)
   const [isDataTransferOpen, setIsDataTransferOpen] = useState(false)
+  const [isHelpOpen, setIsHelpOpen] = useState(() => !hasSeenHelpGuide())
+
+  const closeHelpDialog = () => {
+    markHelpGuideSeen()
+    setIsHelpOpen(false)
+  }
   const wishCount = useWishlistStore((state) => Object.keys(state.wishes).length)
   const theme = useThemeStore((state) => state.theme)
   const toggleTheme = useThemeStore((state) => state.toggleTheme)
@@ -103,6 +110,17 @@ const AppLayout: React.FC = () => {
             >
               {theme === 'dark' ? '☀️' : '🌙'}
             </button>
+
+            {/* 사용 안내 / 도움말 버튼 */}
+            <button
+              type="button"
+              className="help-nav-btn"
+              onClick={() => setIsHelpOpen(true)}
+              aria-label="사용 안내 및 도움말"
+              title="사용 안내 및 도움말"
+            >
+              ?
+            </button>
           </div>
         </div>
       </nav>
@@ -118,6 +136,11 @@ const AppLayout: React.FC = () => {
       {/* 데이터 관리 (백업/복원) 다이얼로그 */}
       {isDataTransferOpen && (
         <DataTransferDialog onClose={() => setIsDataTransferOpen(false)} />
+      )}
+
+      {/* 최초 방문자 안내 및 도움말 다이얼로그 */}
+      {isHelpOpen && (
+        <HelpDialog onClose={closeHelpDialog} />
       )}
     </div>
   )

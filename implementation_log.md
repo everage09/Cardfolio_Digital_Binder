@@ -316,3 +316,16 @@ pm run build 정상 통과.
   - 기존 사용자 `localStorage` 키 및 백업 포맷은 호환성을 위해 유지.
 - **검증**: `npm run typecheck` 및 `npm run build` 정상 통과.
 
+
+### 2026-12-29 — 최초 방문자 안내 및 도움말(`?`) 모달 구현
+
+- **주요 구현 내용**:
+  - `src/components/HelpDialog.tsx`:
+    - `HELP_GUIDE_VERSION = '1'` 및 `localStorage` 키(`cardfolio-help-guide-version`) 기반 안내 확인 여부 관리(`hasSeenHelpGuide`, `markHelpGuideSeen`).
+    - 카드 조회/수량 관리, 아이돌·유닛·브랜드 검색, 위시리스트 및 인쇄/PDF 저장, 브라우저 저장 및 JSON 백업 안내 UI 구현 (`ESC` 및 바깥 클릭 닫기 지원).
+  - `src/app/App.tsx`:
+    - 최초 방문 시(또는 안내 버전 불일치 시) `HelpDialog` 자동 표시, 닫을 때 현재 안내 버전 기록.
+    - 상단 네비게이션 바 테마 토글 버튼 우측에 `?` 도움말 버튼 추가.
+  - `src/styles/app.css`: `.help-nav-btn`, `.help-dialog` 다크/라이트 모드 및 모바일 반응형 스타일 추가.
+- **검증**: `npm run typecheck` 및 `npm run build` 정상 통과.
+
