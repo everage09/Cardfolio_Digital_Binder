@@ -306,3 +306,13 @@ pm run build 정상 통과.
   - `vite` Critical 1건 및 `react-router` High 2건 해소 (`npm audit` 취약점 0건 달성).
 - **검증**: `npm outdated` (미갱신 항목 0건), `npm audit` (`found 0 vulnerabilities`), `npm run typecheck`, `npm run build` 정상 통과.
 
+
+### 2026-12-29 — 서비스 표기명을 `Cardfolio Binder`로 변경
+
+- **주요 구현 내용**:
+  - `index.html`: 문서 `<title>`을 `Cardfolio Binder`로 변경.
+  - `src/app/App.tsx`: 상단 네비게이션 로고 텍스트 및 `aria-label`을 `Cardfolio Binder`로 변경.
+  - `src/features/wishlist/WishlistExportView.tsx`: 인쇄/PDF 출력 상단 제목을 `Cardfolio Binder 위시 리스트`로 변경.
+  - 기존 사용자 `localStorage` 키 및 백업 포맷은 호환성을 위해 유지.
+- **검증**: `npm run typecheck` 및 `npm run build` 정상 통과.
+

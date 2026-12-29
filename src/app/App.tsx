@@ -42,8 +42,8 @@ const AppLayout: React.FC = () => {
       {/* 전역 상단 네비게이션 바 */}
       <nav className="global-nav">
         <div className="global-nav-inner">
-          <Link to="/" className="nav-brand" onClick={returnHome} aria-label="Cardfolio 홈 · 전체 카드로 이동">
-            <span className="nav-logo-text">Cardfolio</span>
+          <Link to="/" className="nav-brand" onClick={returnHome} aria-label="Cardfolio Binder 홈 · 전체 카드로 이동">
+            <span className="nav-logo-text">Cardfolio Binder</span>
             <span className="nav-logo-sub">아이돌마스터 카드폴리오</span>
           </Link>
           <div className="nav-actions">

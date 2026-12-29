@@ -194,7 +194,7 @@ export const WishlistPrintModal: React.FC<WishlistPrintModalProps> = ({
           <div ref={sheetRef} className="wishlist-print-sheet">
             <header className="wishlist-print-sheet-header">
               <div>
-                <h1 className="wishlist-print-sheet-title">Cardfolio 위시 리스트</h1>
+                <h1 className="wishlist-print-sheet-title">Cardfolio Binder 위시 리스트</h1>
                 {searchQuery && (
                   <p className="wishlist-print-sheet-filter">
                     검색 필터: “{searchQuery}”
