@@ -1,0 +1,2 @@
+1. 서비스 표기명 Cardfolio -> Cardfolio Binder로 변경 지시
+2. 서비스 이용 가이드 안내 도움말 기능 구현 지시.
